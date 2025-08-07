@@ -6,7 +6,7 @@ export default function Header() {
      <div className={Styles.header}>
             <h1>🛒 Loja de Eletrônicos</h1>
             <p>Os melhores produtos com os melhores preços!</p>
-            <p>📊 Total de produtos: <span id="totalProducts">0</span></p>
+            <p>📊 Total de produtos: <span id="totalProducts">10</span></p>
         </div>
     )
 }

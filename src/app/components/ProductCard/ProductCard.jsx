@@ -8,14 +8,16 @@ export default function ProductCard({ product }) {
                 <div className={styles.productImage}>
                     <Image
                         src={product.image}
-                        alt={product.title}
-                        width={300}
-                        height={200}
+                        alt={product.alt}
+                        fill
+                        style={{ objectFit: 'cover' }}
+                        priority
                     />
                 </div>
                 <div className={styles.productTitle}>{product.title}</div>
                 <div className={styles.productPrice}>{product.price}</div>
                 <div className={styles.productDescription}>{product.description}</div>
+                <div className={styles.productStars}>{product.stars}</div>
                 
             </div>
         </div>
